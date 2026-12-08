@@ -7,9 +7,8 @@
 ![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20macOS-lightgrey.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
-**A Wierd yet high potential terminal graphics engine**
+**A Terminal Graphics Engine Exploring Alternative Rendering Architectures**
 
-*I dicide what terminal do - not others*
 
 </div>
 
@@ -32,21 +31,21 @@
 
 ## 🌟 Overview
 
-**Akshchitra Engine** is a engine based upon unique and weird methods and architectures i developed over experience and ressearch on it over 2+ years. i design this not to beat FPS, i already had done beat them. main goal of it to give a serious immersive experience to terminal graphics.
+**Akshchitra Engine** is a terminal graphics engine based on alternative methods and architectures developed through more than two years of experimentation and research. Its primary goal is to provide an immersive terminal graphics experience.
 
-The name "Akshchitra" derives from Sanskrit, where "Aksh" (अक्ष) means "eye" and "Chitra" (चित्र) means "picture" — literally "eye-pictures" or "visual art for the eyes." This philosophy drives every aspect of the engine's design. yeah - i like sanskrit, urdu, hindi and more so i keep drive weird names. good weird names.
+The name "Akshchitra" derives from Sanskrit, where "Aksh" (अक्ष) means "eye" and "Chitra" (चित्र) means "picture" — literally "eye-pictures" or "visual art for the eyes." This concept informs the engine's visual identity.
 
 ### Why Terminal Graphics?
 
-why normal graphics? right - yeah i like terminal graphics coz of sharp, uniqye texture which even gui fails to delivers - so why not i make something for others too -
+Terminal graphics offer a distinctive visual texture that differs from conventional graphical interfaces. This project explores that visual style and makes it available for other developers.
 
-it is my opensource premium project - but i have better ones which are private property.
+
 
 for this one:
 - **Zero Dependencies**: No external libraries, no graphics drivers except ANSI escape sequences and c++ standard library
-- **Lightweight**: Minimal memory footprint, instant startup [i expect atleast basic c++ knowledge from user to use it]
-- **Retro Aesthetic**: Beautiful pixel-art style rendering [terminals are retro by design]
-- **Practical**: Perfect for TUI applications, monitoring dashboards, and games [more like uniqueness and weirdness]
+- **Lightweight**: Minimal memory footprint, instant startup
+- **Retro Aesthetic**: Beautiful pixel-art style rendering
+- **Practical**: Perfect for TUI applications, monitoring dashboards, and games
 
 ---
 
@@ -80,7 +79,7 @@ for this one:
 ---
 
 ## 🏗 Architecture
-my best of best work here - even though it emerges during the process!
+
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -151,7 +150,7 @@ g++ -O3 -std=c++11 -o CODE_FILE
 ### Minimal Example
 
 ```cpp
-#include "akshchitra_engine.cpp" // i do recomend durect cpp file - coz of autmatic linking and no need to worry about linking errors: yeah it is design choice
+#include "akshchitra_engine.cpp"
 
 int main() {
     akschitraEngine engine;
@@ -265,7 +264,7 @@ direct results: heavy hard rendering
 | **Pixels/sec** | 463826 px/s |
 | **Characters/sec** | 434751 chars/s |
 | **Total Elements/s** | 898577 elem/s |
-| **Status** | EXCELLENT - Can handle 60+ FPS |
+| **Status** | Can handle 60+ FPS |
 
 ### kitty-terminal:
 | Metric | Value |
@@ -278,7 +277,7 @@ direct results: heavy hard rendering
 | **Pixels/sec** | 758891 px/s |
 | **Characters/sec** | 767302 chars/s |
 | **Total Elements/s** | 1526193 elem/s |
-| **Status** | EXCELLENT - Can handle 60+ FPS |
+| **Status** | Can handle 60+ FPS |
 
 ### Side-by-Side Comparison
 
@@ -292,13 +291,13 @@ direct results: heavy hard rendering
 | **Pixels/sec** | 758,891 px/s | 463,826 px/s |
 | **Characters/sec** | 767,302 chars/s | 434,751 chars/s |
 | **Total Elements/s** | 1,526,193 elem/s | 898,577 elem/s |
-| **Status** | EXCELLENT - Can handle 60+ FPS | EXCELLENT - Can handle 60+ FPS |
+| **Status** | Can handle 60+ FPS | Can handle 60+ FPS |
 
 ### Note
-- the test.cpp does use rand() colors, each and every color is unique and random - so it is not a gimick
+- The benchmark uses `rand()` to generate random colors for rendering operations.
 - Performance may vary based on terminal emulator, system load, and other factors.
 - the exact code which is used for benchmarking is in "tests data/test.cpp" - you can check it out and run it yourself to see the results.
-- no need to say it fake without checking it yourself - coz i have no reason to fake it.
+
 
 ---
 
@@ -494,33 +493,3 @@ If you find this project useful, please consider giving it a star! ⭐
 [⬆ Back to Top](#akshchitra-engine)
 
 </div>
-
----
-
-## 📊 Project Statistics
-
-- **Lines of Code**: 500+
-- **Memory Footprint**: < 1MB
-- **Dependencies**: 0 (Zero!)
-- **Compile Time**: < 1 second
-- **Startup Time**: < 10ms
-- **API Methods**: 12+
-- **Color Formats**: 3
-
----
-
-## 🎓 Learning Resources
-
-Want to understand how terminal graphics work?
-
-1. **ANSI Escape Codes**: [Wikipedia Article](https://en.wikipedia.org/wiki/ANSI_escape_code)
-2. **True Color Support**: [Terminal Guide](https://gist.github.com/XVilka/8346728)
-3. **Terminal Graphics**: [History & Evolution](https://en.wikipedia.org/wiki/Text-based_user_interface)
-
-- i suggest "fuck arround and find out"
-
----
-
-This README represents the culmination of countless hours of optimization, testing, and refinement. The Akshchitra Engine isn't just code—it's a testament to what's possible when we push the boundaries of conventional thinking.
-
-**Welcome to the weird world of terminal graphics.** 🚀
